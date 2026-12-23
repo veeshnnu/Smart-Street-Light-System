@@ -4,6 +4,12 @@ A small embedded systems project I completed using an STM32 Blue Pill microcontr
 
 ![Hardware setup](hardware.jpg)
 
+##  Working demo
+
+Covering the LDR sensor (simulating darkness) turns the street lights ON automatically.
+
+[Watch the demo video](demo.mp4)
+
 ## How it works
 
 - An **LDR (light sensor)** reads the ambient light level through the STM32's 12-bit ADC, averaging 10 samples per reading to ignore noise.
